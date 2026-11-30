@@ -1,266 +1,245 @@
+import poupiInicio from '../assets/projects/poupi-inicio.png'
+import poupiLancamento from '../assets/projects/poupi-lancamento-rapido.png'
+import poupiCartoes from '../assets/projects/poupi-cartoes.png'
 import ciclomedDashboard from '../assets/projects/ciclomed-dashboard.png'
 import ciclomedPacientes from '../assets/projects/ciclomed-pacientes.png'
 import ciclomedMedicamentos from '../assets/projects/ciclomed-medicamentos.png'
 import siftBusca from '../assets/projects/sift-busca.png'
 import siftVagas from '../assets/projects/sift-vagas.png'
 import siftFontes from '../assets/projects/sift-fontes.png'
+import avatar from '../assets/photos/avatar.jpg'
+import aboutPhoto from '../assets/photos/joao-cristo-redentor.jpg'
 
 export const profile = {
   name: 'João Pedro Francisco Batista Ramos',
+  displayName: 'João Pedro Francisco',
   shortName: 'João Pedro',
-  role: 'Desenvolvedor Back-End',
-  roles: ['C# & .NET', 'ASP.NET & Web API', 'Azure & SQL Server', 'Razor & React'],
-  tagline:
-    'Construo APIs, integrações e sistemas corporativos com .NET. Também atuo no front-end, com Razor e React.',
-  location: 'Volta Redonda / RJ',
+  initials: 'JP',
+  photo: avatar,
   email: 'joaopedrofbr1@gmail.com',
   whatsapp: '5524999203432',
+  whatsappLabel: '(24) 99920-3432',
+  city: 'Volta Redonda, RJ',
 }
 
 export const socials = [
-  { label: 'GitHub', href: 'https://github.com/joaofbr', icon: 'github' },
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/joaofbr1/', icon: 'linkedin' },
-  { label: 'Instagram', href: 'https://www.instagram.com/fbr.joao/', icon: 'instagram' },
+  { id: 'github', label: 'GitHub', handle: 'joaofbr', href: 'https://github.com/joaofbr' },
+  { id: 'linkedin', label: 'LinkedIn', handle: 'in/joaofbr1', href: 'https://www.linkedin.com/in/joaofbr1/' },
+  { id: 'instagram', label: 'Instagram', handle: 'fbr.joao', href: 'https://www.instagram.com/fbr.joao/' },
 ]
 
-export const navLinks = [
-  { id: 'inicio', label: 'Início' },
-  { id: 'sobre', label: 'Sobre' },
-  { id: 'experiencia', label: 'Experiência' },
-  { id: 'projetos', label: 'Projetos' },
-  { id: 'skills', label: 'Skills' },
-  { id: 'contato', label: 'Contato' },
+export const nav = [
+  { to: '/', label: 'Início' },
+  { to: '/projetos', label: 'Projetos' },
+  { to: '/sobre', label: 'Sobre' },
+  { to: '/contato', label: 'Contato' },
 ]
 
-export const stats = [
-  { value: '3+', label: 'anos com C# e .NET' }
-]
-
-export const about = {
-  paragraphs: [
-    'Trabalho há mais de 3 anos com C# e .NET. No dia a dia, crio APIs REST, faço integrações com serviços externos e ajudo a modernizar sistemas legados que ainda rodam em produção. No banco, trabalho com SQL Server, Entity Framework e NHibernate, tanto na modelagem quanto na otimização das consultas, e uso o Azure (Functions, WebJobs e DevOps) para tarefas em segundo plano. Também atuo no front-end, com Razor e React.',
-    'Foi durante minha trajetória acadêmica no IFRJ que descobri minha paixão pela programação. Comecei me identificando com o front-end, mas foi no meu primeiro estágio, explorando o back-end, que encontrei minha vocação. Hoje transito entre os dois lados com naturalidade.',
-    'O projeto de que mais me orgulho foi liderar a modernização mobile de um ERP educacional, onde cuidei de todo o back-end: login com JWT, permissões por perfil e os endpoints que sustentam o aplicativo. No fim, o tempo dos gestores com tarefas administrativas caiu em até 50%. Gosto de entender bem o problema antes de partir para a solução e prezo por um código limpo e fácil de manter.',
-  ],
-  highlights: [
-    { label: 'Graduação', value: 'Licenciatura em Computação, IFRJ (2022 - em andamento)' },
-    { label: 'Técnico', value: 'Técnico em Informática, IFRJ (2019 - 2022)' },
-    { label: 'Foco', value: 'Back-end .NET, com atuação também no front-end (Razor e React)' },
-    { label: 'Localização', value: 'Volta Redonda / RJ' },
+export const home = {
+  greeting: 'Olá, eu sou o João',
+  headline: 'Do banco de dados à tela.',
+  intro: [
+    'Sou desenvolvedor full stack .NET no Sistema EGD, onde desenvolvo o ERP de instituições de ensino da API às telas. Fora do trabalho, construo ',
+    { text: 'projetos próprios', to: '/projetos' },
+    '. Estou procurando ',
+    { text: 'vaga remota ou híbrida', to: '/contato' },
+    '.',
   ],
 }
 
-export const experiences = [
-  {
-    role: 'Desenvolvedor de Software',
-    company: 'Sistema EGD',
-    period: 'Fev 2024 - atual',
-    summary:
-      'Desenvolvo e mantenho o ERP da empresa, usado em produção por instituições de ensino, atuando do banco de dados às rotinas na nuvem.',
-    bullets: [
-      'Desenvolvimento e manutenção do ERP em C#, ASP.NET MVC, Razor e Web API, atuando principalmente no back-end',
-      'Criação de APIs REST com Entity Framework e NHibernate, com o código organizado em camadas (Controller, Service e Repository)',
-      'Integração com serviços externos: Firebase (autenticação e push) e APIs fiscais para emissão de NFS-e',
-      'Rotinas serverless no Azure (Functions e WebJobs) para processamento em segundo plano',
-      'Otimização de consultas no SQL Server e investigação de problemas em produção',
-      'Refatoração de sistema legado para Web API e Blazor WebAssembly, separando as regras de negócio da tela',
-      'Front-end do sistema em Razor, consumindo as APIs que eu mesmo desenvolvo',
-    ],
-    highlight: {
-      title: 'EGD Portal Mobile (iOS/Android)',
-      summary:
-        'Liderei tecnicamente a virada do sistema legado para uma versão mobile-first e fiquei responsável por todo o back-end em .NET que sustenta o app.',
-      bullets: [
-        'Endpoints REST de gestão acadêmica e do dashboard gerencial',
-        'Login com JWT e controle de permissões por perfil de usuário',
-        'Serviço de notificações push integrado ao Firebase',
-        'Front-end em React e empacotamento híbrido com Capacitor, com apoio do Claude Code',
-        'Pipeline de CI/CD para publicação nas lojas',
-        'Resultado: queda de 40% a 50% no tempo dos gestores com tarefas administrativas, com acesso de qualquer lugar',
-      ],
-    },
-    tags: ['C#', 'ASP.NET MVC', 'Razor', 'Web API', 'Blazor WASM', 'React', 'Azure', 'SQL Server'],
-  },
-  {
-    role: 'Estagiário Back-End',
-    company: 'Sistema EGD',
-    period: 'Jul 2023 - Fev 2024',
-    summary:
-      'Primeiro contato profissional com back-end, atuando na manutenção de sistemas em produção.',
-    bullets: [
-      'Manutenção dos sistemas e correção de bugs em ASP.NET MVC e C#',
-      'Análise e ajuste de consultas no SQL Server para melhorar o desempenho',
-    ],
-    tags: ['C#', 'ASP.NET MVC', 'SQL Server'],
-  }
-]
-
 export const projects = [
   {
-    title: 'EGD Portal Mobile',
-    subtitle: 'Aplicativo iOS/Android · projeto de destaque',
+    slug: 'poupi',
+    title: 'Poupi',
+    color: '#0e7a55',
+    personal: true,
+    summary: 'Controle financeiro pessoal e da família, com lançamento por texto livre.',
+    context: 'Projeto pessoal · no ar, em beta fechado',
     description:
-      'Modernização mobile-first de um ERP educacional legado. Liderei tecnicamente a virada e fui responsável por todo o back-end em .NET que sustenta o app, dos endpoints à publicação nas lojas.',
-    bullets: [
-      'Back-end em .NET com os endpoints de gestão acadêmica e do dashboard gerencial',
-      'Autenticação com JWT e permissões por perfil',
-      'Serviço de notificações push integrado ao Firebase',
-      'Front-end em React, desenvolvido com apoio do Claude Code',
-      'Empacotamento híbrido com Capacitor e pipeline de CI/CD para as lojas',
-      'Reduziu de 40% a 50% o tempo dos gestores com tarefas administrativas',
+      'App de finanças para uma pessoa ou para a casa toda. Cada cadastro abre um espaço isolado; no modo família, os integrantes veem os mesmos lançamentos e dividem despesas entre si.',
+    points: [
+      'Lançamento por texto livre: “mercado 189,90 no nubank ontem” vira valor, categoria, data e cartão. O interpretador é feito só de regras, sem IA, e aprende a categoria com o histórico de 12 meses da própria família.',
+      'Isolamento entre contas: o identificador da família sai sempre do token, nunca do corpo da requisição, e todo repositório filtra por ele. Pedir o ID de outra família devolve 404.',
+      'Fatura de cartão: a compra guarda a data real e conta no mês da fatura. Parcelas se ancoram na data da compra, para duas não caírem na mesma fatura em fevereiro.',
+      'API no Render e banco no Neon, nos planos grátis. Um Worker da Cloudflare mantém a API acordada das 6h à meia-noite, para caber nas 750 horas mensais.',
     ],
-    tech: ['.NET', 'C#', 'Web API', 'JWT', 'Firebase', 'React', 'Capacitor', 'CI/CD', 'Claude Code'],
+    tech: ['C#', '.NET 10', 'EF Core', 'PostgreSQL', 'JWT', 'React 19', 'TypeScript', 'Tailwind', 'TanStack Query'],
+    links: [
+      { label: 'Ver o site', href: 'https://poupi-site.pages.dev/' },
+      { label: 'Código no GitHub', href: 'https://github.com/joaofbr/poupi' },
+    ],
+    note: 'As telas usam dados de demonstração.',
+    gallery: [
+      {
+        src: poupiInicio,
+        width: 1920,
+        height: 1200,
+        label: 'Início: totais do mês e gastos por categoria.',
+        alt: 'Tela inicial do Poupi com o campo de lançamento rápido, receitas, despesas e saldo de novembro, gráfico de gastos por categoria e as últimas transações',
+      },
+      {
+        src: poupiLancamento,
+        width: 1920,
+        height: 1200,
+        label: 'Lançamento rápido: o texto vira um rascunho para conferir.',
+        alt: 'Janela Confirmar lançamento do Poupi lendo a frase “mercado 189,90 no nubank ontem” como despesa de R$ 189,90 em Mercado, no cartão Nubank, fatura de dezembro',
+      },
+      {
+        src: poupiCartoes,
+        width: 1920,
+        height: 1200,
+        label: 'Cartões: fatura aberta e data de fechamento.',
+        alt: 'Tela de cartões do Poupi com o cartão Nubank, a fatura de dezembro aberta e a regra de quais compras entram nela',
+      },
+    ],
   },
   {
+    slug: 'ciclomed',
     title: 'CicloMed',
-    subtitle: 'Ciclos de retirada de medicamentos · front-end + API',
+    color: '#1d4ed8',
+    personal: true,
+    summary: 'Avisa os pacientes antes de vencer o prazo de retirada do medicamento.',
+    context: 'Projeto pessoal · front-end e API',
     description:
-      'Acompanha quando cada paciente precisa retirar seu medicamento de novo e avisa antes do prazo. Dividido em dois repositórios que se complementam: uma SPA em React e TypeScript e uma Web API em .NET 8.',
-    bullets: [
-      'Dashboard com total de pacientes, avisos próximos, atrasados e notificações do dia',
-      'Cadastro de pacientes com medicamento, data da retirada atual e cálculo da próxima',
-      'Status automático por paciente: em dia, aviso próximo ou atrasado',
-      'Envio de aviso individual ou para todos os pacientes pendentes do dia',
-      'Front-end em React 19 e TypeScript com Tailwind CSS, React Router e TanStack Query',
-      'Formulários com React Hook Form e validação de esquema com Zod',
-      'API em .NET 8 com endpoints de pacientes, medicações, notificações e dashboard',
-      'Arquitetura em camadas nos dois lados (domínio, aplicação, infraestrutura e apresentação)',
-      'Front-end containerizado com Docker e servido por nginx',
-      'Desenvolvido com apoio do Claude Code no dia a dia',
+      'Acompanha quando cada paciente precisa voltar para retirar o medicamento e avisa antes do prazo. São dois repositórios: uma SPA em React e TypeScript e uma Web API em .NET 8.',
+    points: [
+      'Cada paciente tem o medicamento, a data da retirada atual e a próxima. Daí sai o status: em dia, aviso próximo ou atrasado.',
+      'Aviso individual ou para todos os pacientes pendentes do dia, a partir do painel.',
+      'Camadas de domínio, aplicação, infraestrutura e apresentação nos dois repositórios.',
+      'Formulários com React Hook Form e Zod, dados com TanStack Query e o front em Docker, servido por nginx.',
     ],
-    tech: [
-      'React',
-      'TypeScript',
-      'Tailwind',
-      '.NET 8',
-      'C#',
-      'Docker',
-      'Claude Code',
-    ],
+    tech: ['C#', '.NET 8', 'React 19', 'TypeScript', 'Tailwind', 'TanStack Query', 'Docker'],
     links: [
-      { label: 'Front-end', href: 'https://github.com/joaofbr/CicloMed' },
-      { label: 'API', href: 'https://github.com/joaofbr/CicloMed.API' },
+      { label: 'Código do front-end', href: 'https://github.com/joaofbr/CicloMed' },
+      { label: 'Código da API', href: 'https://github.com/joaofbr/CicloMed.API' },
     ],
     gallery: [
       {
         src: ciclomedDashboard,
-        label: 'dashboard: avisos do dia e pendências',
-        alt: 'Dashboard do CicloMed com os totais de pacientes, avisos próximos, atrasados e notificações do dia, e um painel para enviar avisos',
+        width: 1913,
+        height: 862,
+        label: 'Painel: avisos do dia e pendências.',
+        alt: 'Painel do CicloMed com os totais de pacientes, avisos próximos, atrasados e notificações do dia, e um bloco para enviar avisos',
       },
       {
         src: ciclomedPacientes,
-        label: 'pacientes: retiradas, prazos e status',
+        width: 1917,
+        height: 866,
+        label: 'Pacientes: retiradas, prazos e status.',
         alt: 'Tela de pacientes do CicloMed, em tabela com medicamento, retirada atual, próxima retirada e status de cada paciente',
       },
       {
         src: ciclomedMedicamentos,
-        label: 'medicamentos: catálogo e ciclos',
+        width: 1917,
+        height: 861,
+        label: 'Medicamentos: catálogo e ciclos.',
         alt: 'Tela de medicamentos do CicloMed, listando nome, ciclo, descrição e situação de cada medicamento',
       },
     ],
   },
   {
+    slug: 'sift',
     title: 'Sift',
-    subtitle: 'Agregador de vagas',
+    color: '#39414f',
+    personal: true,
+    summary: 'Busca vagas em vários portais e deixa à vista só as que importam.',
+    context: 'Projeto pessoal · web e linha de comando',
     description:
-      'Busca vagas em vários portais a partir das suas palavras-chave, ranqueia por relevância e funciona como uma caixa de entrada: só o que você decide fica salvo.',
-    bullets: [
-      'Coleta paralela em fontes como LinkedIn, Gupy, Remotive, RemoteOK, Arbeitnow, Himalayas e We Work Remotely',
-      'Ranking ponderado por onde o termo aparece: título 3×, tags 2×, descrição 1×',
-      'Suporte a termos de exclusão, para filtrar vagas fora do alvo',
-      'O banco guarda apenas as decisões (interessado, aplicado, descartado), e o resto some entre buscas',
-      'Back-end em Python com uma única dependência de runtime, SQLite e arquitetura limpa em quatro camadas',
-      'Interfaces web em React com TypeScript e também por linha de comando',
-      'Desenvolvido com apoio do Claude Code no dia a dia',
+      'Busca vagas em vários portais a partir das suas palavras-chave, ordena por relevância e funciona como uma caixa de entrada: só o que você decide fica salvo.',
+    points: [
+      'Coleta em paralelo em portais como LinkedIn, Gupy, Remotive, RemoteOK, Arbeitnow, Himalayas e We Work Remotely.',
+      'Ranking por onde o termo aparece: título vale 3, tags valem 2, descrição vale 1. Termos de exclusão tiram as vagas fora do alvo.',
+      'O banco guarda só as decisões (interesse, apliquei, descartada). O resto some entre uma busca e outra.',
+      'Back-end em Python com uma única dependência de runtime, SQLite e quatro camadas. Dá para usar pela web, em React, ou pela linha de comando.',
     ],
-    tech: ['Python', 'SQLite', 'React', 'TypeScript', 'Vite', 'Clean Architecture', 'Claude Code'],
-    links: [{ label: 'GitHub', href: 'https://github.com/joaofbr/sift' }],
+    tech: ['Python', 'SQLite', 'React', 'TypeScript', 'Vite'],
+    links: [{ label: 'Código no GitHub', href: 'https://github.com/joaofbr/sift' }],
     gallery: [
       {
-        src: siftBusca,
-        label: 'busca: palavras-chave, exclusões e localidade',
-        alt: 'Tela de busca do Sift, com campos de palavras-chave, termos a descartar e filtro de localidade',
-      },
-      {
         src: siftVagas,
-        label: 'vagas: para decidir, interesse, apliquei, descartadas',
+        width: 1436,
+        height: 856,
+        label: 'Vagas: para decidir, interesse, apliquei e descartadas.',
         alt: 'Lista de vagas do Sift, com abas de triagem e botões para marcar interesse ou descartar',
       },
       {
+        src: siftBusca,
+        width: 1576,
+        height: 858,
+        label: 'Busca: palavras-chave, exclusões e localidade.',
+        alt: 'Tela de busca do Sift, com campos de palavras-chave, termos a descartar e filtro de localidade',
+      },
+      {
         src: siftFontes,
-        label: 'fontes: o que está ligado em cada busca',
+        width: 1457,
+        height: 861,
+        label: 'Fontes: o que está ligado em cada busca.',
         alt: 'Tela de fontes do Sift, com as origens de vagas e o estado ligado ou desligado de cada uma',
       },
     ],
-  }
-]
-
-export const skillGroups = [
-  {
-    title: 'Linguagens',
-    items: [
-      { name: 'C#', icon: 'csharp' },
-      { name: 'SQL', icon: 'database' },
-      { name: 'JavaScript', icon: 'javascript' },
-      { name: 'Python', icon: 'python' },
-    ],
   },
   {
-    title: 'Back-End',
-    items: [
-      { name: '.NET', icon: 'dotnet' },
-      { name: 'ASP.NET MVC', icon: 'dotnet' },
-      { name: 'Web API', icon: 'api' },
-      { name: 'Autenticação JWT', icon: 'api' },
-      { name: 'Azure Functions', icon: 'cloud' },
-      { name: 'WebJobs', icon: 'cloud' },
+    slug: 'egd-portal-mobile',
+    title: 'EGD Portal Mobile',
+    color: '#8a3b16',
+    personal: false,
+    summary: 'O app do ERP da Sistema EGD para iOS e Android. Liderei a parte técnica e fiz o back-end.',
+    context: 'Sistema EGD · código fechado',
+    description:
+      'Liderei a passagem do sistema legado da Sistema EGD para uma versão pensada para o celular e fiz todo o back-end em .NET que sustenta o app.',
+    points: [
+      'Endpoints de gestão acadêmica e do painel gerencial.',
+      'Login com JWT e permissões por perfil de usuário.',
+      'Notificações push pelo Firebase.',
+      'Front-end em React empacotado com Capacitor, com pipeline de CI/CD para as lojas.',
     ],
-  },
-  {
-    title: 'Front-End',
-    items: [
-      { name: 'Razor', icon: 'dotnet' },
-      { name: 'React', icon: 'react' },
-      { name: 'TypeScript', icon: 'typescript' },
-      { name: 'Blazor WebAssembly', icon: 'blazor' },
-      { name: 'MudBlazor', icon: 'ui' },
-    ],
-  },
-  {
-    title: 'Dados',
-    items: [
-      { name: 'SQL Server', icon: 'database' },
-      { name: 'Entity Framework', icon: 'database' },
-      { name: 'NHibernate', icon: 'database' },
-      { name: 'Dapper', icon: 'database' },
-      { name: 'Otimização de queries', icon: 'database' },
-    ],
-  },
-  {
-    title: 'Cloud, Mobile & DevOps',
-    items: [
-      { name: 'Azure', icon: 'azure' },
-      { name: 'Azure DevOps', icon: 'devops' },
-      { name: 'CI/CD', icon: 'devops' },
-      { name: 'Capacitor', icon: 'capacitor' },
-      { name: 'Firebase', icon: 'firebase' },
-    ],
-  },
-  {
-    title: 'Ferramentas & Práticas',
-    items: [
-      { name: 'Git', icon: 'git' },
-      { name: 'GitHub', icon: 'github' },
-      { name: 'Scrum', icon: 'workflow' },
-      { name: 'Kanban', icon: 'kanban' },
-      { name: 'Claude Code', icon: 'ai' },
-    ],
+    result:
+      'Segundo os gestores, o tempo gasto com tarefas administrativas caiu entre 40% e 50%, agora com acesso de qualquer lugar.',
+    tech: ['C#', '.NET', 'Web API', 'JWT', 'Firebase', 'React', 'Capacitor', 'CI/CD'],
+    links: [],
+    note: 'Projeto da Sistema EGD. O código e as telas não são públicos.',
+    gallery: [],
   },
 ]
 
-export const contactConfig = {
-  formspreeId: '',
-  get endpoint() {
-    return this.formspreeId ? `https://formspree.io/f/${this.formspreeId}` : null
+export const about = {
+  title: 'Prazer, eu sou o João.',
+  photo: {
+    src: aboutPhoto,
+    width: 696,
+    height: 929,
+    alt: 'João Pedro de camiseta branca e boné, com o Cristo Redentor ao fundo, no Rio de Janeiro',
   },
+  intro: [
+    'Sou desenvolvedor full stack em Volta Redonda, no Rio de Janeiro. Trabalho com C# e .NET desde 2023 e hoje cuido do sistema por inteiro: banco, API e telas.',
+    'Comecei pelo front-end, no técnico do IFRJ. No primeiro estágio fui para o back-end, e hoje trabalho nos dois lados.',
+  ],
+  work: [
+    [
+      'Estou no Sistema EGD desde 2023. Desenvolvo o ERP usado por instituições de ensino, do banco às telas: APIs REST com Entity Framework e NHibernate, integrações com o Firebase e com APIs fiscais de NFS-e, rotinas no Azure, consultas no SQL Server e as telas em Razor.',
+    ],
+    [
+      'Também migro partes do sistema legado para Web API e Blazor WebAssembly, tirando a regra de negócio das telas. E liderei a parte técnica do ',
+      { text: 'EGD Portal Mobile', to: '/projetos/egd-portal-mobile' },
+      ', o app do sistema para iOS e Android.',
+    ],
+  ],
+  roles: [
+    { title: 'Desenvolvedor de Software', when: 'fev 2024 – hoje' },
+    { title: 'Estagiário de back-end', when: 'jul 2023 – fev 2024' },
+  ],
+  education: [
+    { title: 'Licenciatura em Computação, IFRJ', when: '2022 – em andamento' },
+    { title: 'Técnico em Informática, IFRJ', when: '2019 – 2022' },
+  ],
+  tools: [
+    'No dia a dia: C#, .NET, ASP.NET MVC e Web API, Entity Framework, NHibernate, Dapper, SQL Server, Azure Functions, WebJobs e Azure DevOps. Nas telas: Razor, React, TypeScript e Blazor.',
+    'Também uso PostgreSQL, Docker, Firebase, Python e o Claude Code, este no trabalho e nos projetos deste site.',
+  ],
+  outro: ['Quer conversar? ', { text: 'Meus contatos estão aqui', to: '/contato' }, '.'],
+}
+
+export const contact = {
+  title: 'Fale comigo.',
+  lead: 'Estou procurando vaga de desenvolvedor .NET, remota ou híbrida. Pode ser CLT ou PJ.',
 }

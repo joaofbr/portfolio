@@ -1,15 +1,23 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-br" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0a0a0c" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0d1218" />
+    <meta name="color-scheme" content="dark light" />
+    <script>
+      try {
+        if (localStorage.getItem('theme') === 'light') {
+          document.documentElement.dataset.theme = 'light'
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#f6f3ee')
+        }
+      } catch (error) {}
+    </script>
 
-    <title>João Pedro Francisco | Desenvolvedor Back-End</title>
+    <title>João Pedro Francisco · Desenvolvedor full stack .NET</title>
     <meta
       name="description"
-      content="Desenvolvedor back-end com C#, .NET, ASP.NET e Azure, atuando também no front-end com Razor e React. Experiências, projetos e contato."
+      content="Desenvolvedor full stack .NET em Volta Redonda (RJ). Desenvolvo o ERP da Sistema EGD, da API às telas, e construo projetos próprios como o Poupi, o CicloMed e o Sift."
     />
     <meta name="author" content="João Pedro Francisco Batista Ramos" />
 
@@ -18,17 +26,17 @@
 
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="pt_BR" />
-    <meta property="og:title" content="João Pedro Francisco | Desenvolvedor Back-End" />
+    <meta property="og:title" content="João Pedro Francisco · Desenvolvedor full stack .NET" />
     <meta
       property="og:description"
-      content="Desenvolvedor back-end com C#, .NET, ASP.NET e Azure, atuando também no front-end com Razor e React."
+      content="Do banco de dados à tela. Projetos, experiência e contato."
     />
     <meta property="og:url" content="https://joaofbr.github.io/portfolio/" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300..700&family=Newsreader:opsz,wght@6..72,400..700&display=swap"
       rel="stylesheet"
     />
   </head>

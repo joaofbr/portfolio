@@ -1,0 +1,245 @@
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: var(--fs-small);
+  color: var(--text-2);
+  transition: color var(--dur) var(--ease);
+}
+
+.back-link:hover {
+  color: var(--text);
+}
+
+.project__title {
+  margin-top: 1.25rem;
+}
+
+.project__lead {
+  max-width: 40ch;
+  margin-top: clamp(1rem, 2.5vw, 1.5rem);
+}
+
+.project__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2rem;
+  margin-top: clamp(1.5rem, 3vw, 2rem);
+}
+
+.project__link {
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent);
+}
+
+.project__hero {
+  margin-top: clamp(2.5rem, 6vw, 4rem);
+}
+
+.project__art.card--wide {
+  aspect-ratio: 16 / 9;
+}
+
+.project__art .card__phone {
+  right: 4%;
+  width: 66%;
+}
+
+.project__art .motif {
+  width: 26%;
+}
+
+@media (min-width: 760px) {
+  .project__art.card--wide {
+    aspect-ratio: 16 / 7;
+  }
+
+  .project__art .card__phone {
+    right: 12%;
+    width: 50%;
+  }
+
+  .project__art .motif {
+    width: 20%;
+  }
+}
+
+.project__body {
+  margin-top: clamp(2.5rem, 6vw, 4rem);
+}
+
+.project__result {
+  margin-top: 1.75rem;
+  font-family: var(--font-serif);
+  font-size: var(--fs-h2);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.project__tech {
+  margin-top: 1.75rem;
+  color: var(--text-2);
+}
+
+.project__note {
+  margin-top: 0.5rem;
+  font-size: var(--fs-small);
+  color: var(--text-2);
+}
+
+.project__more {
+  display: grid;
+  gap: var(--gap);
+  margin-top: clamp(2.5rem, 6vw, 4rem);
+}
+
+@media (min-width: 760px) {
+  .project__more {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.project__next {
+  margin-top: var(--space-xl);
+}
+
+.next-link {
+  display: inline-grid;
+  gap: 0.25rem;
+}
+
+.next-link__label {
+  font-size: var(--fs-small);
+  color: var(--text-2);
+}
+
+.next-link__title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-serif);
+  font-size: var(--fs-h2);
+  font-weight: 600;
+  line-height: 1.1;
+  transition: color var(--dur) var(--ease);
+}
+
+.next-link__title svg {
+  width: 0.7em;
+  height: 0.7em;
+  color: var(--accent);
+  transition: transform var(--dur) var(--ease);
+}
+
+.next-link:hover .next-link__title {
+  color: var(--accent);
+}
+
+.next-link:hover svg {
+  transform: translateX(6px);
+}
+
+.shot__button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border-radius: var(--radius);
+  background-color: var(--surface);
+  overflow: hidden;
+  cursor: zoom-in;
+}
+
+.shot__button img {
+  width: 100%;
+  height: auto;
+  transition: transform 320ms var(--ease);
+}
+
+.shot__button:hover img {
+  transform: scale(1.01);
+}
+
+.shot__caption {
+  margin-top: 0.75rem;
+  font-size: var(--fs-small);
+  color: var(--text-2);
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: clamp(1rem, 4vw, 3rem);
+  background-color: rgb(8 11 15 / 0.94);
+  color: #f1eee8;
+}
+
+.lightbox__figure {
+  display: flex;
+  flex-direction: column;
+  width: min(1200px, 100%);
+  min-width: 0;
+}
+
+.lightbox__figure img {
+  width: 100%;
+  height: auto;
+  max-height: 80vh;
+  object-fit: contain;
+  border-radius: var(--radius);
+}
+
+.lightbox__caption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding-top: 0.75rem;
+  font-size: var(--fs-small);
+}
+
+.lightbox__counter {
+  opacity: 0.7;
+}
+
+.lightbox__button {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: rgb(241 238 232 / 0.1);
+  font-size: 1.15rem;
+  transition: background-color var(--dur) var(--ease);
+}
+
+.lightbox__button:hover {
+  background-color: rgb(241 238 232 / 0.2);
+}
+
+.lightbox__close {
+  position: absolute;
+  top: clamp(0.75rem, 3vw, 1.5rem);
+  right: clamp(0.75rem, 3vw, 1.5rem);
+}
+
+@media (max-width: 700px) {
+  .lightbox__nav {
+    position: absolute;
+    bottom: clamp(1rem, 4vw, 2rem);
+  }
+
+  .lightbox__nav--prev {
+    left: calc(50% - 56px);
+  }
+
+  .lightbox__nav--next {
+    right: calc(50% - 56px);
+  }
+}

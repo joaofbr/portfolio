@@ -1,0 +1,90 @@
+.intro {
+  padding-block: clamp(1.5rem, 6vw, 5rem) clamp(4rem, 10vw, 8rem);
+}
+
+.intro__title {
+  margin-top: 0.75rem;
+}
+
+.intro__body {
+  display: grid;
+  gap: clamp(2.5rem, 6vw, 3.5rem);
+  align-items: center;
+  margin-top: clamp(1.25rem, 3vw, 2rem);
+}
+
+.intro__lead {
+  max-width: 44ch;
+}
+
+.intro__art {
+  width: 100%;
+  max-width: 30rem;
+  height: auto;
+}
+
+.featured .h2 {
+  margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.featured__more {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.art {
+  color: var(--text-2);
+  overflow: visible;
+}
+
+.art path,
+.art rect,
+.art ellipse,
+.art circle {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.art .art__solid {
+  fill: var(--bg);
+  transition: fill 240ms var(--ease);
+}
+
+.art .art__wire {
+  stroke-width: 2.5;
+  stroke-dasharray: 0 8;
+  opacity: 0.6;
+}
+
+.art .art__packet {
+  fill: var(--accent);
+  stroke: none;
+}
+
+.art__part {
+  animation: art-in 700ms var(--ease) both;
+  animation-delay: calc(var(--i) * 140ms + 150ms);
+}
+
+@keyframes art-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+@media (min-width: 960px) {
+  .intro__body {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr);
+    gap: calc(var(--gap) * 2);
+  }
+
+  .intro__art {
+    justify-self: end;
+  }
+}
