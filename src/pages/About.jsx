@@ -1,22 +1,26 @@
 import { about } from '../data/site'
 import useTitle from '../lib/useTitle'
 import RichText from '../components/RichText'
+import SunRays from '../components/SunRays'
 
 export default function About() {
   useTitle('Sobre')
 
   return (
     <div className="container about">
-      <h1 className="display">{about.title}</h1>
+      <h1 className="display about__title">{about.title}</h1>
 
       <div className="about__intro">
-        <img
-          className="about__photo"
-          src={about.photo.src}
-          alt={about.photo.alt}
-          width={about.photo.width}
-          height={about.photo.height}
-        />
+        <div className="about__figure">
+          <img
+            className="about__photo"
+            src={about.photo.src}
+            alt={about.photo.alt}
+            width={about.photo.width}
+            height={about.photo.height}
+          />
+          <SunRays />
+        </div>
         <div className="lead about__lead">
           {about.intro.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>

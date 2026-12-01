@@ -5,13 +5,139 @@
   margin-top: clamp(2rem, 5vw, 3.5rem);
 }
 
-.about__photo {
+.about__title,
+.about__lead,
+.about__body {
+  position: relative;
+  z-index: 2;
+}
+
+.about__figure {
+  position: relative;
   width: 100%;
   max-width: 28rem;
+  container-type: inline-size;
+}
+
+.about__photo {
+  width: 100%;
   height: auto;
   aspect-ratio: 3 / 4;
   object-fit: cover;
   border-radius: var(--radius);
+}
+
+.sun {
+  --ray-core: rgb(255 246 228 / 0.95);
+  --ray-soft: rgb(255 238 214 / 0.3);
+  --sun-glow: radial-gradient(
+    circle,
+    rgb(255 250 236 / 0.85) 0%,
+    rgb(255 220 170 / 0.32) 34%,
+    rgb(255 220 170 / 0) 70%
+  );
+
+  position: absolute;
+  left: 66.2%;
+  top: 49.8%;
+  z-index: 1;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  transition: transform 700ms var(--ease);
+}
+
+:root[data-theme='light'] .sun {
+  --ray-core: rgb(226 132 24 / 0.9);
+  --ray-soft: rgb(226 132 24 / 0.3);
+
+  mix-blend-mode: normal;
+}
+
+:root[data-theme='light'] .sun__ray {
+  --start: var(--edge);
+}
+
+:root[data-theme='light'] .sun__glow {
+  display: none;
+}
+
+.about__figure:hover .sun {
+  transform: scale(1.12);
+}
+
+.sun__glow {
+  position: absolute;
+  left: -18cqw;
+  top: -18cqw;
+  width: 36cqw;
+  height: 36cqw;
+  border-radius: 50%;
+  background: var(--sun-glow);
+  opacity: 0.8;
+  transition: opacity 700ms var(--ease);
+  animation: sun-pulse 5s ease-in-out infinite alternate;
+}
+
+.about__figure:hover .sun__glow {
+  opacity: 1;
+}
+
+.sun__ray {
+  --start: var(--from);
+
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--len);
+  height: var(--w);
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    transparent var(--start),
+    var(--ray-core) var(--peak),
+    transparent 100%
+  );
+  transform-origin: 0 50%;
+  transform: translateY(-50%) rotate(var(--a));
+  animation:
+    ray-grow 1.4s var(--ease) both,
+    ray-shimmer 6s ease-in-out infinite alternate;
+  animation-delay: var(--d), calc(var(--d) + 1.4s);
+}
+
+.sun__ray::after {
+  content: '';
+  position: absolute;
+  inset: -5px 0;
+  border-radius: inherit;
+  background: inherit;
+  filter: blur(6px);
+  opacity: 0.7;
+}
+
+.sun__ray--soft {
+  --ray-core: var(--ray-soft);
+}
+
+@keyframes ray-grow {
+  from {
+    opacity: 0;
+    transform: translateY(-50%) rotate(var(--a)) scaleX(0);
+  }
+}
+
+@keyframes ray-shimmer {
+  to {
+    opacity: 0.6;
+  }
+}
+
+@keyframes sun-pulse {
+  to {
+    transform: scale(1.15);
+  }
 }
 
 .about__lead p + p {

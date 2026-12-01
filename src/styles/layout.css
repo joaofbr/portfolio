@@ -12,6 +12,7 @@
 .page {
   flex: 1;
   padding-block: clamp(2.5rem, 7vw, 5.5rem) var(--space-xl);
+  overflow: clip;
   animation: page-in 320ms var(--ease) both;
 }
 
